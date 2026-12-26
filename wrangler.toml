@@ -1,13 +1,6 @@
-name = "auto-mailer-worker"
+name = "cszztjg"
 main = "src/index.js"
 compatibility_date = "2026-01-01"
 
-# 绑定 D1 数据库（部署后可在 CF 控制台 Settings -> Bindings 添加变量名 DB，或填入下方 database_id 后重新部署）
-[[d1_databases]]
-binding = "DB"
-database_name = "mailer_db"
-database_id = "00000000-0000-0000-0000-000000000000"
-
-# 每天执行一次的定时任务（UTC 01:00）
 [triggers]
 crons = ["0 1 * * *"]
